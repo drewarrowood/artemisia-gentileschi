@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "artemisia-gentileschi",
+  "slug": "artemisia-gentileschi",
+  "short_slug": "gentileschi",
+  "bot_name": "Artemisia Gentileschi",
+  "thoth_card": "Princess of Disks · Earth of Earth",
+  "slot": "77",
+  "librarian_rank": 39,
+  "repo": "drewarrowood/artemisia-gentileschi",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 2558509,
+    "sha256": "cbce9baf520afaaaa531884894242be8ae33117c904ddd0b3bff186a8c56d8cc",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "303af8e370070f06ce4972b3b71a26c2575d228871d59a66b547685c8e1ee0e4",
+    "WRITINGS.md": "69f89beed8431dc66346b0fd488e2ba59cc33f2ffe69793b7fea560db7b04886",
+    "library/INDEX.json": "68a468a435ec06f05c7b3d8ad274ec32bdd1154f0f5727bd423c0798fcf01db2",
+    "portrait/SOURCE.txt": "b7adc5551faf026e8fd8af67e66bc2718f9eccbe893ea957d55dfc0a2d1313d8",
+    "portrait/avatar.gif": "cbce9baf520afaaaa531884894242be8ae33117c904ddd0b3bff186a8c56d8cc",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "d6a752e5dfb97f55ab2e956073625b0f122bcb0983b0f85f98672cb20c95731a"
+  }
+}

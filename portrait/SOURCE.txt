@@ -1,0 +1,7 @@
+Persona: Artemisia Gentileschi
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 2558509
+SHA-256: cbce9baf520afaaaa531884894242be8ae33117c904ddd0b3bff186a8c56d8cc
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.
